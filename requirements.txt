@@ -1,0 +1,13 @@
+streamlit
+langchain
+langchain-community
+tiktoken
+openai
+chromadb
+langchain[openai]
+langchain-mcp-adapters
+langgraph
+onnxruntime
+openapi-spec-validator
+PyYAML 
+mcp
